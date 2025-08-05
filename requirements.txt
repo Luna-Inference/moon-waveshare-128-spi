@@ -3,3 +3,10 @@ gpiozero==2.0.1
 numpy==2.2.6
 pillow==11.3.0
 spidev==3.7
+colorzero==2.0
+gpiod==2.3.0
+gpiozero==2.0.1
+lgpio==0.2.2.0
+numpy==2.2.6
+pillow==11.3.0
+spidev==3.7

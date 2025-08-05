@@ -1,6 +1,6 @@
 
 import time
-from . import lcdconfig
+from . import lcdconfig_orangepi as lcdconfig
 
 class LCD_1inch28(lcdconfig.RaspberryPi):
 
